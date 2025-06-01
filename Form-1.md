@@ -1,0 +1,3 @@
+Form 1 contains the functionality of taking a screenshot uploading it to IMGBB using the IMGBB API and uploads it using HTTPS using [Newsoft.Json](https://github.com/JamesNK/Newtonsoft.Json) then once IMGBB responds back with an image URL that will be deleted after 5 minutes Microsoft [Webview2](https://developer.microsoft.com/en-us/microsoft-edge/webview2?form=MA13LH) initiates an instance that goes to "https://lens.google.com/uploadbyurl?url={imageUrl}" where {imageUrl} represents the URL IMGBB responded with and the data will be displayed to the user of the app without any modifications
+
+Note: Form 1 also contains code that contains Rounded Corners, No Window Borders, and Loading animations and the crop to search logo
