@@ -1,0 +1,1 @@
+SearchBarForm contains a search bar designed to look similar to google's search bar while still having the functionality to search on google and has the button to initiate Form 3 so it can search for whats playing
