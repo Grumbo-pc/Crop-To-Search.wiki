@@ -1,3 +1,3 @@
-Form 3 contains the code to record a 7 second audio clip using [NAudio](https://github.com/naudio/NAudio) and saving it as "result.wav" then executes "ACRCloudRecognitionTest.exe" Modified Source Code Of [ACRcloud SDK](https://github.com/acrcloud/acrcloud_sdk_csharp)((https://github.com/acrcloud/acrcloud_sdk_csharp)] That is a Modified to detect whats playing after recording a 7 second audio clip
+Form 3 contains the code to record a 7 second audio clip using [NAudio](https://github.com/naudio/NAudio) and saving it as "result.wav" then executes "ACRCloudRecognitionTest.exe" Modified Source Code Of [ACRcloud SDK](https://github.com/acrcloud/acrcloud_sdk_csharp)(https://github.com/acrcloud/acrcloud_sdk_csharp)] That is a Modified to detect whats playing after recording a 7 second audio clip
 
 Note: the source code files of the modified version are located in the ACRReognitionTest folder, 
