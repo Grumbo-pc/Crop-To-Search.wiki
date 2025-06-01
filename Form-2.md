@@ -1,0 +1,1 @@
+Form 2 is the semi-transparent black back-drop where its function is aesthetics and when clicked on just close the entire program (if clicked on) and delete the screenshot (if taken) (To Ensure User Privacy)
